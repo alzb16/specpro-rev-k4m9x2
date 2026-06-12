@@ -203,7 +203,9 @@ details.qa summary{
 details.qa summary::-webkit-details-marker{display:none;}
 details.qa summary .qmark{
   color:var(--accent); font-family:var(--font-ui); font-weight:700; font-size:13px;
-  flex:0 0 auto; margin-top:2px;
+  flex:0 0 auto; margin-top:2px; margin-right:4px;
+  min-width:1.4em; text-align:center; padding:1px 0;
+  background:rgba(31,56,100,.08); border-radius:4px;
 }
 details.qa summary::after{
   content:"▸"; margin-left:auto; color:var(--ink-faint); transition:transform .15s;
@@ -216,6 +218,8 @@ details.qa .ans{
 details.qa .ans .tag{
   display:inline-block; font-family:var(--font-ui); font-size:11px; font-weight:700;
   letter-spacing:.5px; text-transform:uppercase; color:var(--accent); margin-bottom:5px;
+  margin-right:9px; padding:1px 7px; background:rgba(31,56,100,.09); border-radius:4px;
+  vertical-align:1px;
 }
 
 /* ---------- GENERIC ---------- */
